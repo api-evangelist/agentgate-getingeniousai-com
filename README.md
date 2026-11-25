@@ -66,7 +66,7 @@
 
 AgentGate, developed by Ingenious AI, provides a machine‑readable agent‑access policy standard that lets website owners declare which AI agents may interact with their site, what actions are permitted, and the commercial terms such as pricing tiers. The platform offers a free policy generator, a validator, and paid plans for batch validation and hosted policy URLs, enabling transparent and automated agent governance.
 
-**Areas:** Company · AI · Policy · Governance · SaaS
+**Areas:** Company · Artificial Intelligence · Policy · Governance · Software-as-a-Service
 
 ## AgentGate (Ingenious AI) on APIs.io
 
@@ -123,25 +123,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.4** — thin · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 31.3** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
-| Contract governance | 65.5 |
-| Operational transparency | 29.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 73.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 15.3** — agent-aware
+**Agent readiness 7.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -160,6 +160,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
