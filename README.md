@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentGate, developed by Ingenious AI, provides a machine‑readable agent‑access policy standard that lets website owners declare which AI agents may interact with their site, what actions are permitted, and the commercial terms such as pricing tiers. The platform offers a free policy generator, a validator, and paid plans for batch validation and hosted policy URLs, enabling transparent and automated agent governance.
+AgentGate, created by Ingenious AI, delivers a machine‑readable agent‑access policy framework that enables website owners to explicitly define which AI agents are permitted to interact with their sites, the specific actions those agents may perform, and the associated commercial terms such as pricing tiers and usage limits. The service includes a free policy generator, a validation tool, and paid subscription plans for bulk validation, hosted policy URLs, and enterprise‑grade governance features. By providing transparent, standardized policy documents, AgentGate helps organizations maintain compliance, protect user data, and foster trust in AI‑driven interactions across the web.
 
-**Areas:** Company · Artificial Intelligence · Policy · Governance · Software-as-a-Service
+**Areas:** Company · AI · Policy · Governance · SaaS
 
 ## AgentGate (Ingenious AI) on APIs.io
 
@@ -123,25 +123,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 34.7** — thin · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.8 |
 | Contract quality | 0.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 28.6 |
+| Contract governance | 65.5 |
+| Operational transparency | 26.7 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 61.7 |
+| Access clarity | 51.5 |
 
-**Agent readiness 7.4** — agent-aware
+**Agent readiness 15.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | derived (partial credit) |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -160,9 +160,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
